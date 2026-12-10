@@ -6,7 +6,7 @@ It features a clean glassmorphism UI, multiple beautiful themes, speech recognit
 
 ---
 
-## Featuress
+## Features
 
 - Modern Chat Interface
 - Multiple Themes
